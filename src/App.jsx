@@ -54,7 +54,7 @@ function App() {
 
   const DeveloperInfo = () => (
     <div style={{ fontSize: '13px', color: 'var(--text-muted)', letterSpacing: '0.3px' }}>
-      Developed by <a href="https://bipuldubey.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none', fontWeight: '600', transition: 'color 0.2s' }}>Bipul Dubey</a>
+      Developed by <a href="https://bipuldubey-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none', fontWeight: '600', transition: 'color 0.2s' }}>Bipul Dubey</a>
     </div>
   );
 
